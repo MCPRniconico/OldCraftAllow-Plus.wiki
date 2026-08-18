@@ -4,7 +4,8 @@ Here's a brief explanation (plug-in version only)
 
 There should be a `config.yml` file.
 
-`recipes:
+`
+recipes:
 
   enchanted_golden_apple:
     enabled: true
@@ -13,6 +14,7 @@ There should be a `config.yml` file.
     enabled: true
 
   cobweb_to_string:
-    enabled: true`
+    enabled: true
+`
 
 You can enable or disable recipes by changing this setting.
