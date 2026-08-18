@@ -4,14 +4,15 @@ Here's a brief explanation (plug-in version only)
 
 There should be a `config.yml` file.
 
-`recipes:`
+`recipes:
 
-  `enchanted_golden_apple:`
-    `enabled: true`
+  enchanted_golden_apple:
+    enabled: true
 
-  `nether_wart_block_to_nether_wart:`
-    `enabled: true`
+  nether_wart_block_to_nether_wart:
+    enabled: true
 
-  `cobweb_to_string:`
-    `enabled: true`
+  cobweb_to_string:
+    enabled: true`
 
+You can enable or disable recipes by changing this setting.
